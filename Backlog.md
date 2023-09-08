@@ -1,5 +1,7 @@
 Welcome to the CIEM6302 wiki!
 
+Date: 8 September 2023
+
 | Main research question:       | "How do you predict where the pick-up/drop-off locations are going to be?"                                                                    |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 | Subresearch questions:        | 1. "What different methods could be used?"                                                                                                    |
