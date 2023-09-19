@@ -1,17 +1,51 @@
-# Welcome to the CIEM6302 Wiki
+# Welcome to the KotugGroup1 Wiki
 
-Date: 8 September 2023
+Last update: 19 September 2023
 
-## Main Research Question
+## Weekly meetings:
+- Sprint planning meetings: every Tuesday at 1pm (on-campus)
+- Additional weekly update meeting: every Friday (online or on-campus)
 
-How do you predict where the pick-up/drop-off locations are going to be?
+## Research Questions
+- Main Research Question:
 
-## Subresearch Questions
+_"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling tool be enhanced through the development and evaluation of novel methods for predicting pickup and drop-off coordinates and other relevant variables?"_
 
-1. "What different methods could be used?"
-2. "Which additional input data could be used?"
-3. "What variables are taken into account? And why?"
-4. "What data could be combined? And why?"
+- Subresearch Questions:
+1. _"What advanced predictive methods can be developed and implemented to accurately forecast the coordinates (latitude and longitude) for pickup and drop-off locations of tugs on vessels in the port of Rotterdam?"_
+2. _"Which variables, including AIS data, customer requirements, and port-specific constraints (or lack thereof), play a significant role in determining the pickup and drop-off locations and timing of tugs, as well as the required number of tugs for each vessel operation in the port of Rotterdam, and why are they important?"_
+3. _"Which of the above mentioned variables can be combined in order to increase the reliability of the results, and why can they be combined?"_
+
+
+## Project Backlog:
+
+<img width="1057" alt="Screenshot 2023-09-19 at 14 28 09" src="https://github.com/allanguzmanf/KotugGroup1/assets/112976083/9a3735b7-7324-4449-a09e-81d2eaf3b6bf">
+
+## **Minutes of meetings**
+
+- **19 September** (on-campus):
+1. Implementation of the feedback for Assignment I;
+2. Beginning of the implementation and coding of the visualization part;
+3. Preparation and discussion (questions, comments,...) for the meeting with the tutor (20 September).
+
+
+- **15 September** (online meeting):
+1. Division of the tasks to take the received feedback for assignment I into account;
+2. Research on possible visualizations in order to pick up the most pertinent ones;
+3. Discussion about other/additional data that can be collected;
+4. End of Sprint 1: discussion about organizational improvements that could be brought/implemented for Sprint 2, and discussion about personal feelings and needs so everyone feels good within the team.
+
+- **12 September** (on-campus):
+1. Everyone shared his/her findings on the warmup exercise;
+2. Brain storming in order to approach the problem in te best way possible;
+3. Many different ideas so we decided to provide the professors few different approaches;
+4. Hand in the warmup exercise by the end of the day.
+
+- **8 September** (on-campus): 
+1. Discussion about the project to understand it better and be familiarized with the case;
+2. Project setup;
+3. Beginning of the warmup exercise and division of the tasks (for the exercise) to be prepared for the next meeting.
+
 
 ## Data
 
@@ -28,22 +62,7 @@ How do you predict where the pick-up/drop-off locations are going to be?
 3. Version control: GitHub
 4. Development environment: VS Code
 5. Documentation: GitHub Wiki
+
+
    
   
-| Project Backlog:              |          |          |             |
-|-------------------------------|----------|----------|-------------|
-| Tasks                         | Priority | Time (h) | Responsible |
-| Find research questions       | 5        | 1        | Sarah       |
-| create GitHub env.            | 2        | 1        | Allan       |
-| Familiarize with case         | 3        | 2        | Serge       |
-| Familiarize with data         | 4        | 2        | June        |
-| Write/Clean Code and Markdown | 11       | 20       | Allan       |
-| Start Backlog                 | 1        | 3        | Sarah       |
-| Data Visualisation            | 6        | 50       | Serge       |
-| Data Processing               | 7        | 60       | June        |
-| Data Ethics                   | 8        | 60       | Sarah       |
-| Machine Learning              | 9        | 130      | Allan       |
-| Validation and evaluation     | 10       | 100      | Sarah       |
-| Data Story                    | 12       | 50       | Serge       |
-| Create Presentation           | 13       | 2        | June        |
-| Pitch                         | 14       | 2        | Serge       |
