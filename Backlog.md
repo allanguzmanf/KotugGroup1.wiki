@@ -1,6 +1,6 @@
 # Welcome to the KotugGroup1 Wiki
 
-Last update: 19 September 2023
+Last update: 26 September 2023
 
 ## Weekly meetings:
 - Sprint planning meetings: every Tuesday at 1pm (on-campus)
@@ -22,6 +22,18 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 <img width="1057" alt="Screenshot 2023-09-19 at 14 28 09" src="https://github.com/allanguzmanf/KotugGroup1/assets/112976083/9a3735b7-7324-4449-a09e-81d2eaf3b6bf">
 
 ## **Minutes of meetings**
+
+
+- **26 September** (on-campus):
+1. Discussion on data ethics for our project after watching the class;
+2. Preparation of CHECK I: visualization, data ethics and processing;
+3. Preparation and discussion for last TO-DO for CHECK I;
+4. Preparation and discussion for MIDTERM.
+
+- **22 September** (online):
+1. Discussion on data ethics for our project;
+2. Preparation of CHECK I: visualization and processing;
+
 
 - **19 September** (on-campus):
 1. Implementation of the feedback for Assignment I;
