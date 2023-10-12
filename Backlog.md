@@ -1,6 +1,6 @@
 # Welcome to the KotugGroup1 Wiki
 
-Last update: 3 October 2023
+Last update: 12 October 2023
 
 ## Weekly meetings:
 - Sprint planning meetings: every Tuesday at 1pm (on-campus)
@@ -23,6 +23,17 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 
 ## **Minutes of meetings**
+
+- **10 October** (on-campus):
+1. MIDTERM implementation;
+2. First draft of the final website (with the results).
+
+- **9 October** (MIDTERM in Kotug's office):
+1. Presentation of project;
+2. Discussion with Kotug.
+
+- **6 October** (online meeting):
+1. Final preparation for MIDTERM.
 
 - **3 October** (on-campus):
 1. First thoughts about datastory or dashboard;
