@@ -21,30 +21,127 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 <img width="1052" alt="Screenshot 2023-09-27 at 08 59 04" src="https://github.com/allanguzmanf/KotugGroup1/assets/112976083/d25419f8-f3c3-4817-8c7b-b31015564d28">
 
+## Changes/update in the backlog:
+
+* Date:
+* New Task(s):
+* Completed Task(s):
+* Removed or Deprioritized Task(s):
+* Reasons/Context:
+* Stakeholder Feedback:
+* Risks & Challenges:
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 15 October 2023
+* New Task(s): -
+* Completed Task(s): Prepare midterm II
+* Removed or Deprioritized Task(s): -
+* Reasons/Context: -
+* Stakeholder Feedback: During the week, we went to Kotug for the midterm. We agreed to focus on one method only. They provided us with some tips. Furthermore, we discussed our proposed method.
+* Risks & Challenges: We observed defaults in our data. This impacted our whole ML predictions and we had to work again on the data. This put us into a delicate situation, being delayed with the ML predictions part. We are trying to solve it as soon as possible.
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 8 October 2023
+* New Task(s): Rebuilding the Gant chart, since one member left the project. He fairly realised that he couldn't help us, lacking python knowledges.
+* Completed Task(s): Research on ML, Table with + and - of each method
+* Removed or Deprioritized Task(s): Table with + and - of each method, less important than planned
+* Reasons/Context: Being one member less, we decided to focus more on choosing one method and diven deeper into it, rather than comparing many methods. We were disappointed about it, however we had to do it since we only were 3 members left.
+* Stakeholder Feedback: -
+* Risks & Challenges: Reorganize the projects from A to Z for 3 people, instead of 3.
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 1st October 2023
+* New Task(s): -
+* Completed Task(s): Coding visualization, Video to sensible on ethics, prepare midterm I
+* Removed or Deprioritized Task(s): -
+* Reasons/Context: -
+* Stakeholder Feedback: -
+* Risks & Challenges: -
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 24 September 2023
+* New Task(s): - 
+* Completed Task(s): Research on possible visualization, Data fusion, Data processing
+* Removed or Deprioritized Task(s): Data Fusion
+* Reasons/Context: We remarked that we were going to probably add new data later in the porcess.
+* Stakeholder Feedback:
+* Risks & Challenges: The fact to add new data later in the project will ask us to do a fusion and processing, again...
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 17 September 2023
+* New Task(s): -
+* Completed Task(s): Research on possible visualization
+* Removed or Deprioritized Task(s): -
+* Reasons/Context: -
+* Stakeholder Feedback: -
+* Risks & Challenges: -
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 10 September 2023
+* New Task(s): - 
+* Completed Task(s): Project Setup, Warm up exercise
+* Removed or Deprioritized Task(s): Data collection, priority 3 (instead of 4)
+* Reasons/Context: We needed to know which additional data to include, before researching possible visualization and processing the data.
+* Stakeholder Feedback: -
+* Risks & Challenges: As no dutch are in our group, it is more complicated to access the data from the dutch government.
+* Other Notes: See minutes of meetings.
+
+
 
 ## **Minutes of meetings**
 
+***
+
+- **12 October** (on-campus):
+1. CECK II implementation;
+2. Delay with the predictions due to problems in the processed data;
+3. Second draft of the final website (without the results).
+
+***
+
 - **10 October** (on-campus):
 1. MIDTERM implementation;
-2. First draft of the final website (with the results).
+2. First draft of the final website (without the results).
+
+***
 
 - **9 October** (MIDTERM in Kotug's office):
 1. Presentation of project;
 2. Discussion with Kotug.
 
+***
+
 - **6 October** (online meeting):
 1. Final preparation for MIDTERM.
+
+***
 
 - **3 October** (on-campus):
 1. First thoughts about datastory or dashboard;
 2. First implementation tries of predictions;
 3. Further preparation and discussion for MIDTERM.
 
+***
+
 - **29 September** (online meeting):
 1. Finalization of CHECK I;
 2. Check up on new backlog and being sure that everyone is fine with the new organization;
 3. Brainstorming on possibe ways to predict drop-off and pick-up locations;
 4. Further preparation and discussion for MIDTERM.
+
+***
 
 - **26 September** (on-campus):
 1. Discussion on data ethics for our project after watching the class;
@@ -54,16 +151,20 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 5. New Backlog with the 3 members only;
 6. Preparation and discussion for MIDTERM.
 
+***
+
 - **22 September** (online):
 1. Discussion on data ethics for our project;
 2. Preparation of CHECK I: visualization and processing;
 
+***
 
 - **19 September** (on-campus):
 1. Implementation of the feedback for Assignment I;
 2. Beginning of the implementation and coding of the visualization part;
 3. Preparation and discussion (questions, comments,...) for the meeting with the tutor (20 September).
 
+***
 
 - **15 September** (online meeting):
 1. Division of the tasks to take the received feedback for assignment I into account;
@@ -71,11 +172,15 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 3. Discussion about other/additional data that can be collected;
 4. End of Sprint 1: discussion about organizational improvements that could be brought/implemented for Sprint 2, and discussion about personal feelings and needs so everyone feels good within the team.
 
+***
+
 - **12 September** (on-campus):
 1. Everyone shared his/her findings on the warmup exercise;
 2. Brain storming in order to approach the problem in te best way possible;
 3. Many different ideas so we decided to provide the professors few different approaches;
 4. Hand in the warmup exercise by the end of the day.
+
+***
 
 - **8 September** (on-campus): 
 1. Discussion about the project to understand it better and be familiarized with the case;
