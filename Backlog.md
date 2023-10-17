@@ -1,6 +1,6 @@
 # Welcome to the KotugGroup1 Wiki
 
-Last update: 12 October 2023
+Last update: 17 October 2023
 
 ## Weekly meetings:
 - Sprint planning meetings: every Tuesday at 1pm (on-campus)
@@ -23,7 +23,20 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 ## Changes/update in the backlog:
 
+
+
 * Date:
+* New Task(s):
+* Completed Task(s):
+* Removed or Deprioritized Task(s):
+* Reasons/Context:
+* Stakeholder Feedback:
+* Risks & Challenges:
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 22 October 2023
 * New Task(s):
 * Completed Task(s):
 * Removed or Deprioritized Task(s):
@@ -102,18 +115,26 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 ## **Minutes of meetings**
 
+- **17 October** (on-campus):
+1. Further implementation of ML methods;
+2. Further research of potential ML methods (we needed new possibilities);
+3. Third draft of the final website (without the results);
+4. Division of the tasks to be prepared for the next meeting.
+
 ***
 
-- **12 October** (on-campus):
-1. CECK II implementation;
+- **13 October** (on-campus):
+1. CHECK II implementation;
 2. Delay with the predictions due to problems in the processed data;
-3. Second draft of the final website (without the results).
+3. Second draft of the final website (without the results);
+4. Division of the tasks to be prepared for the next meeting.
 
 ***
 
 - **10 October** (on-campus):
 1. MIDTERM implementation;
-2. First draft of the final website (without the results).
+2. First draft of the final website (without the results);
+3. Division of the tasks to be prepared for the next meeting.
 
 ***
 
@@ -131,7 +152,8 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 - **3 October** (on-campus):
 1. First thoughts about datastory or dashboard;
 2. First implementation tries of predictions;
-3. Further preparation and discussion for MIDTERM.
+3. Division of the tasks to be prepared for the next meeting;
+4. Further preparation and discussion for MIDTERM.
 
 ***
 
@@ -139,7 +161,8 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 1. Finalization of CHECK I;
 2. Check up on new backlog and being sure that everyone is fine with the new organization;
 3. Brainstorming on possibe ways to predict drop-off and pick-up locations;
-4. Further preparation and discussion for MIDTERM.
+4. Division of the tasks to be prepared for the next meeting;
+5. Further preparation and discussion for MIDTERM.
 
 ***
 
@@ -149,13 +172,15 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 3. Preparation and discussion for last TO-DO for CHECK I;
 4. Discussion about the re-organization (4th member left the group);
 5. New Backlog with the 3 members only;
-6. Preparation and discussion for MIDTERM.
+6. Division of the tasks to be prepared for the next meeting;
+7. Preparation and discussion for MIDTERM.
 
 ***
 
 - **22 September** (online):
 1. Discussion on data ethics for our project;
 2. Preparation of CHECK I: visualization and processing;
+3. Division of the tasks to be prepared for the next meeting.
 
 ***
 
