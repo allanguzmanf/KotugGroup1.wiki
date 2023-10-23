@@ -1,6 +1,6 @@
 # Welcome to the KotugGroup1 Wiki
 
-Last update: 17 October 2023
+Last update: 23 October 2023
 
 ## Weekly meetings:
 - Sprint planning meetings: every Tuesday at 1pm (on-campus)
@@ -23,8 +23,6 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 ## Changes/update in the backlog:
 
-
-
 * Date:
 * New Task(s):
 * Completed Task(s):
@@ -36,13 +34,24 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 ***
 
+* Date: 29 October 2023
+* New Task(s): - 
+* Completed Task(s):  write the markdowns, validation, evaluation, datastory, presentation, and pitch
+* Removed or Deprioritized Task(s): - 
+* Reasons/Context: -
+* Stakeholder Feedback: Feedback on the presentation. We will modify the code/the markdowns depending on the received feedback.
+* Risks & Challenges: - 
+* Other Notes: See minutes of meetings.
+
+***
+
 * Date: 22 October 2023
-* New Task(s):
-* Completed Task(s):
-* Removed or Deprioritized Task(s):
-* Reasons/Context:
-* Stakeholder Feedback:
-* Risks & Challenges:
+* New Task(s): Not new tasks, but to take into account the feedback, we need to extend the planned time for the follwoing tasks: write the markdowns, validation and evaluation.
+* Completed Task(s): -
+* Removed or Deprioritized Task(s): -
+* Reasons/Context: Given the feedback on the CHECK II, we will have to add/modify/review the markdowns,the validation, and the evaluation parts.
+* Stakeholder Feedback:Feedback received on CHECK II.
+* Risks & Challenges: The presentation needs to be ready for Friday (in 4 days), we will have to make sure to implement all the provided feedback by then.
 * Other Notes: See minutes of meetings.
 
 ***
@@ -114,6 +123,20 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 
 ## **Minutes of meetings**
+
+
+- **24 October** (on-campus):
+
+
+***
+
+- **20 October** (on-campus):
+1. Further implementation of ML methods;
+2. Evaluation and validation are being discussed;
+3. Fourth draft of the final website (without the results);
+4. Division of the tasks to be prepared for the next meeting.
+
+***
 
 - **17 October** (on-campus):
 1. Further implementation of ML methods;
