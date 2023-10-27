@@ -1,6 +1,6 @@
 # Welcome to the KotugGroup1 Wiki
 
-Last update: 23 October 2023
+Last update: 27 October 2023
 
 ## Weekly meetings:
 - Sprint planning meetings: every Tuesday at 1pm (on-campus)
