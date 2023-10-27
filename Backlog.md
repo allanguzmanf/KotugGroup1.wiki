@@ -14,7 +14,7 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 - Subresearch Questions:
 1. _"What advanced predictive methods can be developed and implemented to accurately forecast the coordinates (latitude and longitude) for pickup and drop-off locations of tugs on vessels in the port of Rotterdam?"_
 2. _"Which variables, including AIS data, customer requirements, and port-specific constraints (or lack thereof), play a significant role in determining the pickup and drop-off locations and timing of tugs, as well as the required number of tugs for each vessel operation in the port of Rotterdam, and why are they important?"_
-3. _"Which of the above mentioned variables can be combined in order to increase the reliability of the results, and why can they be combined?"_
+3. _"Which of the above mentioned variables can be combined in order to increase the reliability of the results, and why can they be combined?"_ If nit enough time, we will at least discuss about which potential combinations and/or additions of variables could be used.
 
 
 ## Project Backlog:
@@ -124,9 +124,17 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 ## **Minutes of meetings**
 
+***
+
+- **27 October** (on-campus):
+1. Presentation in front of the professors and Kotug.
+
+***
 
 - **24 October** (on-campus):
-
+1. Preparation of the presentation;
+2. Preparation of the pitch;
+3. Final coding tasks.
 
 ***
 
