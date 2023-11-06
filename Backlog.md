@@ -1,6 +1,6 @@
 # Welcome to the KotugGroup1 Wiki
 
-Last update: 27 October 2023
+Last update: 6 November 2023
 
 ## Weekly meetings:
 - Sprint planning meetings: every Tuesday at 1pm (on-campus)
@@ -30,6 +30,17 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 * Reasons/Context:
 * Stakeholder Feedback:
 * Risks & Challenges:
+* Other Notes: See minutes of meetings.
+
+***
+
+* Date: 5 November 2023
+* New Task(s): - 
+* Completed Task(s): - 
+* Removed or Deprioritized Task(s): -
+* Reasons/Context: -
+* Stakeholder Feedback: -
+* Risks & Challenges: -
 * Other Notes: See minutes of meetings.
 
 ***
@@ -123,6 +134,21 @@ _"How can the reliability and efficiency of Kotug OptiPort's tugboat scheduling 
 
 
 ## **Minutes of meetings**
+
+***
+
+- **6 November** (on-line):
+1. Online meeting to implement the feedback and to share the work to finish the project.
+
+***
+
+- **31 October** (on-line):
+1. Discussion on the feedback and how to take it into account.
+
+***
+
+- **27 October** (on-campus):
+1. Presentation in front of the professors and Kotug.
 
 ***
 
